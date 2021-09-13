@@ -3,8 +3,8 @@ The On/Off Controller serves two functions:
 1. To turn the entire board on or off using a single button
 2. To control the power supply to the digital portion of the board (+5V)
 
-The board requires two (2) power supplies. A +5V supply for the digital portion of the board, and a ±28V supply for the audio amplifier (analog portion).\
-The on/off controller ***does not*** control the ±28V supply.
+The board requires uses a single +12V power supply. 12V goes to the amplifiers, and a linear regulator steps down the voltage to 5V for the digital portion of the board.\
+The on/off controller ***does not*** control the 12V supply.
 
 ### Components
 #### U1: Linear Regulator
